@@ -1,0 +1,17 @@
+{
+    "total_samples": 5456,
+    "strategy": "chronological",
+    "gap": 18,
+    "train": {
+        "start": 0,
+        "end": 3273
+    },
+    "validation": {
+        "start": 3291,
+        "end": 4364
+    },
+    "test": {
+        "start": 4382,
+        "end": 5456
+    }
+}
